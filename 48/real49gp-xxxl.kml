@@ -27,7 +27,7 @@ End
 
 Lcd
 	Zoom 6
-	Offset  152 259
+	Offset  145 259
 	Color  0 168 192 176
 	Color  1 168 192 176
 	Color  2 168 192 176
@@ -83,37 +83,37 @@ End
 
 Annunciator 1
 	Size 50 40
-	Offset 183 217
+	Offset 176 217
 	Down 1119 2217
 End
 
 Annunciator 2
 	Size 50 40
-	Offset 318 217
+	Offset 311 217
 	Down 1172 2217
 End
 
 Annunciator 3
 	Size 43 40
-	Offset 461 217
+	Offset 454 217
 	Down 1225 2217
 End
 
 Annunciator 4
 	Size 57 40
-	Offset 606 217
+	Offset 599 217
 	Down 1276 2217
 End
 
 Annunciator 5
 	Size 37 40
-	Offset 745 217
+	Offset 738 217
 	Down 1336 2217
 End
 
 Annunciator 6
 	Size 49 40
-	Offset 877 217
+	Offset 870 217
 	Down 1381 2217
 End
 
@@ -529,7 +529,7 @@ End
 Button 121
 	Type 2
 	Size 126 42
-	Offset 152 697
+	Offset 145 697
 	OnDown
 		Press 11
 	End
@@ -541,7 +541,7 @@ End
 Button 122
 	Type 2
 	Size 126 42
-	Offset 284 697
+	Offset 277 697
 	OnDown
 		Press 12
 	End
@@ -553,7 +553,7 @@ End
 Button 123
 	Type 2
 	Size 126 42
-	Offset 416 697
+	Offset 409 697
 	OnDown
 		Press 13
 	End
@@ -565,7 +565,7 @@ End
 Button 124
 	Type 2
 	Size 126 42
-	Offset 548 697
+	Offset 541 697
 	OnDown
 		Press 14
 	End
@@ -577,7 +577,7 @@ End
 Button 125
 	Type 2
 	Size 126 42
-	Offset 680 697
+	Offset 673 697
 	OnDown
 		Press 15
 	End
@@ -589,7 +589,7 @@ End
 Button 126
 	Type 2
 	Size 126 42
-	Offset 812 697
+	Offset 805 697
 	OnDown
 		Press 16
 	End
@@ -601,7 +601,7 @@ End
 Button 127
 	Type 2
 	Size 112 42
-	Offset 28 697
+	Offset 21 697
 	OnDown
 		Press 81
 		Release 81
@@ -615,7 +615,7 @@ End
 Button 128
 	Type 2
 	Size 112 42
-	Offset 954 697
+	Offset 947 697
 	OnDown
 		Press 33
 	End
