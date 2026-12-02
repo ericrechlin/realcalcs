@@ -17,7 +17,7 @@ Global
 	Rom    "rom.38g"
 	Bitmap "real38g-xxxl.png"
 	Icon   "38g.ico"
-	Color  0 190 190 190
+	Color  0 127 127 127
 	Debug  0
 End
 
